@@ -1,0 +1,125 @@
+.sweetalert-popup {
+    background: #080808 !important;
+    border: 1px solid #252525;
+    border-radius: 18px;
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.6);
+}
+
+.sweetalert-title {
+    color: white !important;
+    font-weight: 600;
+}
+
+.sweetalert-confirm {
+    background: linear-gradient(
+        120deg,
+        #FF3B30,
+        #FF1744,
+        #FF69B4
+    );
+
+    color: white;
+    border: none;
+    border-radius: 9px;
+    padding: 11px 25px;
+    cursor: pointer;
+}
+
+.sweetalert-cancel {
+    background: #252525;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    padding: 11px 25px;
+    cursor: pointer;
+}
+
+.swal2-icon {
+    border: none !important;
+}
+
+.sweetalert-success-icon {
+    width: 85px;
+    height: 85px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 2px solid transparent;
+
+    background:
+        linear-gradient(#080808, #080808) padding-box,
+        linear-gradient(
+            120deg,
+            #093D90,
+            #0C51C0,
+            #0F65F0,
+            #DE71B5,
+            #BF479A,
+            #A82781
+        ) border-box;
+
+    box-shadow:
+        0 0 15px rgba(12, 81, 192, 0.25),
+        0 0 30px rgba(12, 81, 192, 0.15);
+}
+
+
+.sweetalert-error-icon {
+    width: 85px;
+    height: 85px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 2px solid transparent;
+
+    background:
+        linear-gradient(#080808, #080808) padding-box,
+        linear-gradient(
+            120deg,
+            #FF3B30,
+            #FF1744,
+            #FF69B4
+        ) border-box;
+
+    box-shadow:
+        0 0 15px rgba(255, 23, 68, 0.25),
+        0 0 30px rgba(255, 105, 180, 0.15);
+}
+
+.sweetalert-success-icon svg,
+.sweetalert-error-icon svg {
+    width: 43px;
+    height: 43px;
+}
+
+.sweetalert-success-icon svg {
+    filter: drop-shadow(
+        0 0 5px rgba(15, 101, 240, 0.5)
+    );
+}
+
+.sweetalert-error-icon svg {
+    filter: drop-shadow(
+        0 0 5px rgba(255, 23, 68, 0.6)
+    );
+}
+
+.sweetalert-success-icon path,
+.sweetalert-error-icon path {
+    fill: none;
+    stroke-width: 5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.sweetalert-success-icon path {
+    stroke: url(#successGradient);
+}
+
+.sweetalert-error-icon path {
+    stroke: url(#errorGradient);
+}

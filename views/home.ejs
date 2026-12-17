@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="/resources/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/sweetalert2/11.26.26/sweetalert2.min.css" integrity="sha512-6/+HUJuCrUvBnvz1/099uvZ8kFmzGn1EPDfXBX9W2sNukWwduYJ2VkteUX/DARp8mtr845p97CxyVLpok8axRg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="/css/home.css">
+    <link rel="stylesheet" href="/css/sweetalert-notifications.css">
+    <title>Feedback Palash</title>
+</head>
+<body>
+
+    <div class="page-container">
+
+        <header class="header">
+        <span class="gradient-text">Suggesstion Form</span>
+        </header>
+
+        <div class="form-container">
+
+            <form class="form-container" method="POST" action="/">
+
+                <div class="tag">Secret Card is an app where you can send messages to your friends and close ones without needing any phone number or gmail.</div>
+                <div class="tag">But I am stuck at a place, and you can help me...</div>
+
+                <div class="tag">Can I know your name ?</div>
+                <input type="text" class="inputbox" name="userName" placeholder="Your Full Name Here" required>
+
+                <div class="tag">What do you think?</div>
+                <div class="suggesstions">
+                    <div><input type="radio" value="Chats" name="messageSuggestion" required> Chat like WhatsApp. Chats will stay after they have been seen. </div>
+                    <div><input type="radio" value="OneTimeMessage" name="messageSuggestion" required> One time message. Messages will be automatically deleted after they have been seen.</div>
+                </div>
+
+                <div class="tag">Anything else?</div>
+                <input type="textarea" class="textarea" name="extraSuggesstion" placeholder="Want to say anything more, any new suggestions...">
+
+                <input type="submit" value="Submit" class="form-btn">
+
+            </form>  
+
+        </div>
+
+        <div id="app-notifications"
+            data-success="<%= success_msg || '' %>"
+            data-error="<%= error_msg || '' %>">
+        </div>
+
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/sweetalert2/11.26.26/sweetalert2.min.js" integrity="sha512-wQWO9n3OD4sHti55Bq8onICVMIXPWCsC9Zu6bW9Me74x7hZxlh/4Gcj0XjtxXR55gttWQ44Koq8yMQ2/TqNstg==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="/js/sweetalert-notifications/sweetalert-notifications.js"></script>
+
+</body>
+</html>
