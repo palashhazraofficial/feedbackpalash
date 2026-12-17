@@ -94,6 +94,7 @@ body {
     border-radius: 9px;
     display: flex;
     flex-direction: column;
+    justify-content: space-evenly;
     justify-content: flex-start;
 }
 
@@ -133,6 +134,6 @@ body {
     }
 
     .suggesstions {
-        height: 80px;
+        height: 100px;
     }
 }
